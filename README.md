@@ -1,22 +1,38 @@
-# Sobre Mí:
-Cloud Support | DevOps | AWS | Python <br>
+# Víctor Martínez
 
-AWS Certified Cloud Practitioner, egresado de AWS Cloud re/Start (Generation Chile), programa intensivo de 400 horas en redes, administración de servidores Linux, seguridad de la información e infraestructura en AWS. Aplico Python, SQL y Bash a la automatización de procesos y el despliegue de infraestructura cloud, con experiencia práctica resolviendo problemas reales sobre EC2, Lambda, RDS y VPC.
-Mi base en desarrollo backend (Python, Flask, PostgreSQL) la uso principalmente para automatizar procesos operacionales y construir herramientas internas, más que para desarrollo de producto. Actualmente curso Ingeniería en Informática y sigo profundizando en el ecosistema AWS.
+**Junior Cloud Engineer | AWS, FinOps & Applied AI**
 
-# Stack:
-### Cloud & Infraestructura
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black) ![GNU Bash](https://img.shields.io/badge/bash-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-
-### Automatización & Backend
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%23003B57.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### Herramientas
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
-### Conocimiento Complementario
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+[![Portafolio](https://img.shields.io/badge/Portafolio-vitonez5198.github.io-0F172A?style=flat-square&logo=githubpages&logoColor=white)](https://vitonez5198.github.io/Portfolio-VM/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-victor--ms--dev-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-ms-dev/)
+[![Email](https://img.shields.io/badge/Email-developer.victorms%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:developer.victorms@gmail.com)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=vitonez5198&icon=7&color=0)](https://visitcount.itsvg.in)
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+### Perfil
+
+Diseño, automatizo y documento arquitecturas en **AWS** con foco en **infraestructura como código (IaC)**, **control de costos (FinOps)** e **IA aplicada**.
+
+- Certificado **AWS Certified Cloud Practitioner** y egresado de **AWS Cloud re/Start** (Generation Chile, 400 horas en redes, Linux, seguridad e infraestructura AWS).
+- En preparación para **AWS Certified Solutions Architect – Associate (SAA-C03)**.
+- Estudiante de **Ingeniería en Informática**. Uso Python, Bash y SQL para automatizar operaciones, construir pipelines de datos y desplegar soluciones serverless.
+
+---
+
+### Proyectos destacados
+
+| Proyecto | Enfoque | Stack principal |
+|---|---|---|
+| [mercado-publico-rag-aws](https://github.com/VitoNez5198/mercado-publico-rag-aws) | Pipeline serverless event-driven para auditoría contractual de licitaciones (Ley 19.886) operando con costo base $0 | Amazon Bedrock, Lambda, S3, SQS/DLQ, DynamoDB, AWS SAM, Python |
+| [aws-finops-auditor](https://github.com/VitoNez5198/aws-finops-auditor) | Auditoría diaria de costos y gobierno de etiquetas EC2 con alertas por webhook y despliegue automatizado | Terraform, EventBridge, Lambda, GitHub Actions, Python |
+| [aws-serverless-postgres-api](https://github.com/VitoNez5198/aws-serverless-postgres-api) | Despliegue y troubleshooting real de API serverless conectada a RDS PostgreSQL bajo políticas IAM restrictivas | Lambda, RDS PostgreSQL, VPC, IAM, Bash, Python |
+| [aws-automated-web-server](https://github.com/VitoNez5198/aws-automated-web-server) | Diseño de red VPC (subred pública, IGW, tablas de ruteo, Security Groups) y aprovisionamiento automático con User Data | VPC, EC2, Amazon Linux, Bash |
+| [Indicadores_Economicos](https://github.com/VitoNez5198/Indicadores_Economicos) | Pipeline ETL en Python con carga incremental (upsert) en PostgreSQL y API REST de consulta histórica | Python, PostgreSQL, Flask, ETL |
+| [Respaldo_Puerto_Bot](https://github.com/VitoNez5198/Respaldo_Puerto_Bot) | Automatización de registro y respaldo fotográfico en operaciones portuarias (reducción del 90% en tiempo de registro) | Python, Concurrencia, Regex, Telegram API |
+
+---
+
+### Stack técnico
+
+- **Cloud & Redes (AWS):** EC2, VPC, IAM, S3, Lambda, RDS, DynamoDB, EventBridge, SQS/DLQ, CloudWatch, CloudTrail, Systems Manager
+- **IaC, FinOps & IA Aplicada:** Terraform, AWS SAM, Amazon Bedrock, Amazon SageMaker, AWS Budgets / Cost Explorer, GitHub Actions
+- **Sistemas, Datos & Automatización:** Linux, Bash, Redes TCP/IP, Python, PostgreSQL, SQLite, Git
