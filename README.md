@@ -3,7 +3,7 @@
 **Junior Cloud Engineer | AWS, FinOps & Applied AI**
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-vitonez5198.github.io-0F172A?style=flat-square&logo=githubpages&logoColor=white)](https://vitonez5198.github.io/Portfolio-VM/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-victor--ms--dev-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-ms-dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-victor--martinez--santibanez-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-martinez-santibanez/)
 [![Email](https://img.shields.io/badge/Email-developer.victorms%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:developer.victorms@gmail.com)
 
 ---
